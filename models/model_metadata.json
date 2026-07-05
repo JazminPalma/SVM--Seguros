@@ -1,0 +1,74 @@
+{
+    "nombre_modelo": "K-means + SVM para riesgo actuarial",
+    "tipo_modelo": "Clustering no supervisado + clasificacion supervisada didactica",
+    "n_clusters": 3,
+    "silhouette_score": 0.178,
+    "variables_numericas": [
+        "age",
+        "bmi",
+        "children",
+        "charges"
+    ],
+    "variables_categoricas": [
+        "sex",
+        "smoker",
+        "region"
+    ],
+    "mapa_riesgo": {
+        "1": "Bajo",
+        "2": "Medio",
+        "0": "Alto"
+    },
+    "svm_kernels": [
+        "linear",
+        "poly",
+        "rbf",
+        "sigmoid"
+    ],
+    "resumen_clusters": [
+        {
+            "cluster": 0,
+            "cantidad_clientes": 234,
+            "edad_promedio": 41.62,
+            "bmi_promedio": 32.01,
+            "nijos_promedio": 1.19,
+            "cargos_promedio": 35148.37,
+            "cargos_mediana": 36708.87,
+            "cargos_maximos": 63770.43,
+            "porcentaje_fumadores": 97.01
+        },
+        {
+            "cluster": 1,
+            "cantidad_clientes": 564,
+            "edad_promedio": 27.14,
+            "bmi_promedio": 28.43,
+            "nijos_promedio": 0.98,
+            "cargos_promedio": 5985.61,
+            "cargos_mediana": 4241.74,
+            "cargos_maximos": 27375.9,
+            "porcentaje_fumadores": 8.33
+        },
+        {
+            "cluster": 2,
+            "cantidad_clientes": 539,
+            "edad_promedio": 50.83,
+            "bmi_promedio": 32.41,
+            "nijos_promedio": 1.18,
+            "cargos_promedio": 11416.66,
+            "cargos_mediana": 10594.5,
+            "cargos_maximos": 31620.0,
+            "porcentaje_fumadores": 0.0
+        }
+    ],
+    "pca_varianza_explicada": [
+        0.2714366608917804,
+        0.178831938886142
+    ],
+    "archivos_generados": [
+        "kmeans_riesgo_actuarial.pkl",
+        "svm_riesgo_actuarial.pkl",
+        "model_metadata.json",
+        "insurance_con_clusters.csv",
+        "svm_resultados_kernels.csv"
+    ]
+}
